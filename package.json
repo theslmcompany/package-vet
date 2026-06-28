@@ -1,0 +1,27 @@
+{
+  "name": "package-vet",
+  "version": "1.0.0",
+  "type": "module",
+  "packageManager": "pnpm@latest",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "express": "^5.2.1",
+    "cors": "^2.8.6",
+    "zod": "^4.4.3",
+    "semver": "^7.6.3",
+    "tsx": "^4.21.0"
+  },
+  "devDependencies": {
+    "typescript": "^6.0.3",
+    "@types/express": "^5.0.6",
+    "@types/node": "^25.6.2",
+    "@types/semver": "^7.5.8"
+  },
+  "scripts": {
+    "build": "tsc && node scripts/copy-data.mjs",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "test": "node --import tsx --test test/*.test.ts",
+    "refresh-popular": "tsx scripts/refresh-popular.ts"
+  }
+}
